@@ -1,3 +1,10 @@
+"""Climate temperatures go through Home Assistant's native temperature API.
+
+Home Assistant 2026.11 reads `native_temperature_unit`,
+`native_current_temperature` and `native_target_temperature` and converts them
+to the user's unit. The side and pillow thermostats report in the system unit,
+so readings, setpoints and the levels sent to the API stay the same in °C and °F.
+"""
 from types import SimpleNamespace
 from unittest.mock import AsyncMock, MagicMock, patch
 
